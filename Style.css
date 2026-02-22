@@ -1,0 +1,16 @@
+.info.legend {
+    background: white;
+    padding: 6px 8px;
+    font-size: 12px;
+    line-height: 18px;
+    color: #555;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.info.legend i {
+    width: 18px;
+    height: 18px;
+    float: left;
+    margin-right: 8px;
+    opacity: 0.8;
+}
